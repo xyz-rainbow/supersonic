@@ -232,3 +232,5 @@ jobs:
         with:
           name: Supersonic-x86_64.AppImage
           path: Supersonic-x86_64.AppImage
+
+# retrigger CI
